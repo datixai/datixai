@@ -1,11 +1,9 @@
 <div align="center">
 
-<!-- Animated header banner -->
-<img width="100%" src="./assets/header.svg" alt="Ahmed Ali — Founder & CEO of Datix AI, Data Scientist and AI Engineer" />
+<img width="100%" src="./assets/header.svg" alt="Ahmed Ali, Founder and CEO of Datix AI, Data Scientist and AI Engineer" />
 
-<!-- Rotating typed headlines -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=67E8F9&center=true&vCenter=true&width=720&lines=Founder+%26+CEO+of+Datix+AI;Where+Data+Becomes+Conscious;Computer+Vision+%7C+Edge+AI+%7C+Deep+Learning;Kaggle+Notebooks+Expert+%E2%80%94+Top+2%25;Research+Intern+%40+NCAI%2C+NUST" alt="Animated professional headlines" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=67E8F9&center=true&vCenter=true&width=720&lines=Founder+%26+CEO+of+Datix+AI;Where+Data+Becomes+Conscious;Computer+Vision+%7C+Edge+AI+%7C+Robotics;Autonomous+Drones+%7C+AI+Apps+%7C+Websites;Kaggle+Notebooks+Expert+%7C+Top+2%25" alt="Animated professional headlines" />
 </a>
 
 <br/>
@@ -35,21 +33,21 @@ class AhmedAli:
     name       = "Ahmed Ali"
     title      = "Data Scientist | AI Engineer | Founder & CEO @ Datix AI"
     location   = "Kotli, AJK, Pakistan"
-    education  = "BS Data Science — University of Kotli AJK (CGPA: 3.64/4.00)"
+    education  = "BS Data Science, University of Kotli AJK (CGPA: 3.64/4.00)"
     thesis     = "FIRO: Edge-Based Wildfire Detection Using MobileNetV2"
 
     research   = "Research Intern @ National Centre of AI (NCAI), NUST Islamabad"
-    expertise  = ["Computer Vision", "Deep Learning", "Edge AI", "Data Analytics", "NLP"]
-    currently  = ["Building Datix AI", "Head of AI @ XactGen", "Preparing the FIRO manuscript"]
+    expertise  = ["Computer Vision", "Deep Learning", "Edge AI", "Robotics", "NLP", "Full-Stack AI Apps"]
+    currently  = ["Building Datix AI", "Head of AI @ XactGen", "Autonomous indoor drones", "FIRO paper"]
     languages  = ["Urdu", "Pahari", "English (IELTS 7.0)", "German (A1)"]
     goal       = "Turn data into intelligent products that solve real-world problems"
 ```
 
-I build end-to-end AI and data solutions: **computer vision, deep learning, edge deployment on Raspberry Pi, analytics dashboards, and full-stack AI web apps**. I've trained 30+ deep learning architectures across 200+ ML projects on Kaggle. Through Datix AI, I lead a team of 5+ delivering for clients in the USA, UK, Canada, Australia, Europe and the Gulf.
+I build end-to-end AI products: **computer vision, edge AI on Raspberry Pi and ESP32, autonomous robotics, AI mobile and web apps, desktop software and analytics dashboards**. I've trained 30+ deep learning architectures across 200+ ML projects on Kaggle. Through Datix AI, I lead a team of 5+ delivering for clients in the USA, UK, Canada, Australia, Europe and the Gulf.
 
 ---
 
-## 🏢 Datix AI — *Where Data Becomes Conscious*
+## 🏢 Datix AI · *Where Data Becomes Conscious*
 
 <div align="center">
 
@@ -71,205 +69,128 @@ A data science and AI development company, registered at the **Software Technolo
 | 💬 [NLP](https://datixai.com/services/nlp) | LLM apps, chatbots, sentiment analysis |
 | 📊 [Business Intelligence](https://datixai.com/services/business-intelligence) & [Data Analytics](https://datixai.com/services/data-analytics) | Dashboards, pipelines, statistics |
 | 🌐 [Web](https://datixai.com/services/web-development) & [App Development](https://datixai.com/services/app-development) | Next.js, React, APIs, iOS and Android |
-| 🔌 [Embedded Systems](https://datixai.com/services/embedded-systems) | Raspberry Pi, IoT, firmware |
+| 🔌 [Embedded Systems](https://datixai.com/services/embedded-systems) | Raspberry Pi, ESP32, drones, IoT, firmware |
 
 ---
 
-## ⚡ Technical Skills
-
-### 🤖 AI & Machine Learning
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-
-### 👁️ Deep Learning & Computer Vision
-
-![YOLOv8](https://img.shields.io/badge/YOLOv8-111F68?style=flat-square)
-![YOLO11](https://img.shields.io/badge/YOLO11-111F68?style=flat-square)
-![MobileNetV2](https://img.shields.io/badge/MobileNetV2-0E7490?style=flat-square)
-![EfficientNet](https://img.shields.io/badge/EfficientNet-0891B2?style=flat-square)
-![ResNet](https://img.shields.io/badge/ResNet-155E75?style=flat-square)
-![VGG16](https://img.shields.io/badge/VGG16-164E63?style=flat-square)
-![Custom CNNs](https://img.shields.io/badge/Custom%20CNNs-0F172A?style=flat-square)
-
-### ✨ NLP & Generative AI
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![OpenAI API](https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white)
-![Claude API](https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![NLTK](https://img.shields.io/badge/NLTK-154F5B?style=flat-square)
-![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white)
-
-### 🔌 Edge & Embedded AI
-
-![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi%205-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
-![TFLite](https://img.shields.io/badge/TensorFlow%20Lite-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Quantisation](https://img.shields.io/badge/Model%20Quantisation-0F172A?style=flat-square)
-![On-device Inference](https://img.shields.io/badge/On--device%20Inference-0E7490?style=flat-square)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-
-### 📊 Data Science & Analytics
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly%20%2F%20Dash-3F4F75?style=flat-square&logo=plotly&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel%20%2F%20VBA-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-![R](https://img.shields.io/badge/R%20(ggplot2)-276DC3?style=flat-square&logo=r&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-
-### 🌐 Web & Tools
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
----
-
-## 💼 Experience
+## 🚀 Featured Projects
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🚀 Founder & CEO — Datix AI
+### 🚁 Autonomous Indoor Drones
 
-📍 Kotli, AJK, Pakistan &nbsp;|&nbsp; 📅 Sep 2025 – Present
+> GPS-free drone patrols over a large model city
 
-- Founded an AI and data venture delivering end-to-end ML and analytics solutions
-- Lead embedded systems, mobile apps and ML deployment pipelines
-- Delivered 30+ projects for clients across Pakistan, USA, UK, Australia and Italy
+- Small drones take off, fly looping patrols and land on rooftop pads with no pilot
+- ArduPilot + indoor beacon positioning + optical flow, no GPS
+- Raspberry Pi ArUco vision for precision landing
+- One-button web dashboard (Flask + React), tested in SITL + Gazebo
 
-</td>
-<td width="50%">
-
-### 🧠 Head of AI — XactGen
-
-📍 Kotli, AJK, Pakistan &nbsp;|&nbsp; 📅 2026 – Present
-
-- Lead AI strategy, product direction and growth at an early-stage AI startup
-- Drive client acquisition and day-to-day execution
+![Status](https://img.shields.io/badge/Client%20project-In%20progress-F97316?style=flat-square)
 
 </td>
-</tr>
-<tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🔬 Research Intern — National Centre of AI (NCAI)
+### 🚂 LionChief AI Train Controller
 
-📍 Intelligent Robotics Lab, Islamabad &nbsp;|&nbsp; 📅 Jul 2025 – Sep 2025
+> Collision prevention for an O-scale model railway
 
-- Trained CNN classifiers on a 6,000+ image wildfire dataset
-- Built a real-time monitoring dashboard with Flask, Dash and Plotly
-- Set up Raspberry Pi 5 for edge deployment and on-device inference
+- ESP32 IR beams and a Raspberry Pi AI camera watch a shared track
+- Stops the other train over Bluetooth (BLE) and resumes when clear
+- Python (bleak), ESPHome YAML and Arduino C++
 
-</td>
-<td width="50%">
-
-### 💻 Freelance Data Scientist — Fiverr
-
-📍 Remote &nbsp;|&nbsp; 📅 2025 – Present
-
-- Level 2 seller with a 5.0★ rating from international clients
-- Data analysis, statistical modelling and machine learning projects
-- Business automation with Excel/VBA, Google Sheets and Power BI
+[![Repo](https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/datixai/lionchief-controller-AI-ESP32)
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 📊 Data Analyst Intern — Xact Mind Pvt Ltd
+### 🛡️ SecretEye · AI Home Security
 
-📍 Kotli, AJK, Pakistan &nbsp;|&nbsp; 📅 Jan 2024 – Mar 2024
+> Smart AI security for every home
 
-- Wrote 50+ Python scripts for data processing and automation
-- Managed SQL databases and automated data collection via web scraping
-- Built interactive client dashboards with Plotly and Dash
-
-</td>
-<td width="50%">
-
-### 🎓 BS Data Science — University of Kotli AJK
-
-📅 2021 – 2025 &nbsp;|&nbsp; CGPA 3.64 / 4.00
-
-- Thesis: **FIRO — Edge-Based Wildfire Detection Using MobileNetV2**
-- Focus: data science, machine learning, AI and edge computing
-
-</td>
-</tr>
-</table>
-
----
-
-## 🚀 Selected AI Work
-
-<table>
-<tr>
-<td width="50%">
-
-### 🔥 FIRO — Edge AI Wildfire Detection
-
-> Real-time forest fire early warning on a Raspberry Pi
-
-- **97% accuracy** on a 6,000+ image dataset (MobileNetV2 + transfer learning)
-- TFLite INT8 inference on Raspberry Pi 5, no cloud required
-- Live dashboard plus fire alerts
-
-[![Repo](https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/datixai/FIRO-FYP)
-
-</td>
-<td width="50%">
-
-### 🛡️ SecretEye — AI Home Security
-
-> Real-time weapon and fight detection
-
-- Android app integrating YOLOv8 and YOLO11
-- False-positive filtering for production reliability
+- Detects weapons, violence and unknown faces, alerts within seconds
+- Android app (Expo, React Native) with one-tap SOS to a control centre
+- Admin website, Flask AI hub (YOLOv8, face recognition), Firebase
 
 [![Repo](https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/datixai/SecretEye)
 
 </td>
-</tr>
-<tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🏋️ AI-Powered Gym Assistant
+### 💪 Fisicora · AI for Physique Coaches
 
-> Real-time posture correction
+> Takes the admin out of coaching practices in Europe
 
-- MediaPipe Pose / MoveNet keypoint tracking
-- Joint-angle biomechanical feedback for workouts
+- Transcribes check-ins and writes the client summary
+- Drafts meal and training plans with macros
+- Next.js app with an English and Italian site, demo and client portal
 
-[![Repo](https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/datixai/AI-Fitness-Trackers)
+[![Repo](https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/datixai/fisicora)
 
 </td>
-<td width="50%">
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### 📈 Automated Analytics Dashboards
+### 🔥 FIRO · Edge AI Wildfire Detection
 
-> 10+ end-to-end client projects
+> Real-time forest fire early warning on a Raspberry Pi
 
-- Excel/VBA dashboards for variance analysis and supply chains
-- Cut manual processing by 80%+
+- **97.10% accuracy**, quantised MobileNetV2 in **2.58 MB**
+- About **63 ms** per inference on a Raspberry Pi 5, no internet needed
+- Live dashboard and fire alerts
 
-[![Repo](https://img.shields.io/badge/Power%20BI%20Dashboards-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/datixai/MS-Power-BI-Dashboards)
+[![Repo](https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/datixai/FIRO-FYP)
+[![Website](https://img.shields.io/badge/Live%20Site-0E7490?style=flat-square&logo=vercel&logoColor=white)](https://firo-gules.vercel.app)
+
+</td>
+<td width="50%" valign="top">
+
+### 🧵 FillFinder
+
+> Embroidery design automation
+
+- Finds closed areas in DST/PES designs, even with crossing lines and gaps
+- Auto-generates fills plus Wilcom-ready shapes
+
+[![Repo](https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/datixai/fillfinder)
 
 </td>
 </tr>
 </table>
+
+---
+
+## 🖥️ Desktop Apps
+
+| App | What it does |
+|---|---|
+| [⌨️ TypeX](https://github.com/datixai/typex) | Free, offline typing tutor for Windows with 49 guided lessons and an on-screen finger guide |
+| [📝 Datex](https://github.com/datixai/Datex) | Complete LaTeX writing studio for Windows: editor, built-in TeX engine and PDF viewer |
+| [💬 XAI Desktop](https://github.com/datixai/xai) | Private AI chat app that runs only on local Ollama models, no cloud |
+| [🧭 ApplyPilot](https://github.com/datixai/jobpilot) | Local AI job-application agent that tailors CVs and cover letters |
+
+---
+
+## 🌐 Websites
+
+| Website | Type |
+|---|---|
+| [Datix AI](https://datixai.com) | Company website |
+| [Kashmir Construction Group](https://kcg-green.vercel.app) | Construction company |
+| [Friends Motors AJK](https://friends-motors-web.vercel.app) | Rent a car |
+| [Chohan Guest House](https://chohan-guest-house.vercel.app) | Hotel and rooms |
+| [JD Travels](https://jd-umber-ten.vercel.app) | Travel and tours |
+| [Adnan Electronics Household](https://electricappliancesweb.vercel.app) | Kitchen appliances store, Dubai |
+| [The Luxe Organization](https://theluxeorg.vercel.app) | Organisation website |
+| [Dept of International Relations, UoK](https://uok-mun.vercel.app) | University department and MUN |
+| [AJK Jobs](https://jobportalajk.vercel.app) | Job portal |
+| [X Cafe](https://barnbite.vercel.app) · [code](https://github.com/datixai/xcafe) | Cafe online ordering template with admin panel |
+| [X Property](https://rightwaydevelopers.vercel.app) · [code](https://github.com/datixai/xpropertyweb) | Real estate website template (Next.js, Firebase) |
 
 ---
 
@@ -278,12 +199,142 @@ A data science and AI development company, registered at the **Software Technolo
 | Project | Focus |
 |---|---|
 | [q-ROFD Fuzzy Dominance](https://github.com/datixai/q-rung-fuzzy-dominance) | q-rung orthopair fuzzy dominance for noisy multi-objective optimisation (NSGA-II/III) |
-| [LionChief AI Train Controller](https://github.com/datixai/lionchief-controller-AI-ESP32) | Collision prevention with ESP32, IR beams, Raspberry Pi AI camera and BLE |
-| [FillFinder](https://github.com/datixai/fillfinder) | Detects closed areas in embroidery designs (DST/PES) and auto-generates fills |
 | [MTG Thermal Printer](https://github.com/datixai/mtg-thermal-printer) | Raspberry Pi 5 card printer with a 70k+ card offline database and Flask dashboard |
-| [Social Safety Net Dashboard](https://github.com/datixai/SocialSafetyNetPlotly) | Plotly/Dash analysis of social spending vs. global happiness (2015–2023) |
+| [Social Safety Net Dashboard](https://github.com/datixai/SocialSafetyNetPlotly) | Plotly/Dash analysis of social spending vs. global happiness (2015-2023) |
+| [Power BI Dashboards](https://github.com/datixai/MS-Power-BI-Dashboards) · [Excel Dashboards](https://github.com/datixai/MS-Excel-Dashboards) | Business dashboards for clients |
 | [100 Deep Learning Projects](https://github.com/datixai/100-DeepLearning-Projects) | Hands-on deep learning notebooks |
 | [AI, Data Science & ML Books](https://github.com/datixai/AI-DataScience-ML-Books) | Curated reading collection |
+
+---
+
+## ⚡ Tech Stack
+
+**AI & ML** &nbsp;
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+
+**Vision** &nbsp;
+![YOLOv8](https://img.shields.io/badge/YOLOv8-111F68?style=flat-square)
+![YOLO11](https://img.shields.io/badge/YOLO11-111F68?style=flat-square)
+![MobileNetV2](https://img.shields.io/badge/MobileNetV2-0E7490?style=flat-square)
+![EfficientNet](https://img.shields.io/badge/EfficientNet-0891B2?style=flat-square)
+![ResNet](https://img.shields.io/badge/ResNet-155E75?style=flat-square)
+![Custom CNNs](https://img.shields.io/badge/Custom%20CNNs-0F172A?style=flat-square)
+
+**LLMs & NLP** &nbsp;
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![OpenAI API](https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white)
+![Claude API](https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white)
+
+**Edge & Robotics** &nbsp;
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi%205-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![ArduPilot](https://img.shields.io/badge/ArduPilot-0F172A?style=flat-square)
+![TFLite](https://img.shields.io/badge/TensorFlow%20Lite-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Quantisation](https://img.shields.io/badge/Model%20Quantisation-0E7490?style=flat-square)
+
+**Data** &nbsp;
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly%20%2F%20Dash-3F4F75?style=flat-square&logo=plotly&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel%20%2F%20VBA-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+
+**Web & Apps** &nbsp;
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+---
+
+## 💼 Experience
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🚀 Founder & CEO · Datix AI
+
+📍 Kotli, AJK, Pakistan &nbsp;|&nbsp; 📅 Sep 2025 - Present
+
+- Founded an AI and data venture delivering end-to-end ML and analytics solutions
+- Lead embedded systems, drones, mobile apps and ML deployment pipelines
+- Delivered 30+ projects for clients across Pakistan, USA, UK, Australia and Italy
+
+</td>
+<td width="50%" valign="top">
+
+### 🧠 Head of AI · XactGen
+
+📍 Kotli, AJK, Pakistan &nbsp;|&nbsp; 📅 2026 - Present
+
+- Lead AI strategy, product direction and growth at an early-stage AI startup
+- Drive client acquisition and day-to-day execution
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔬 Research Intern · National Centre of AI (NCAI)
+
+📍 Intelligent Robotics Lab, Islamabad &nbsp;|&nbsp; 📅 Jul 2025 - Sep 2025
+
+- Trained CNN classifiers on a 6,000+ image wildfire dataset
+- Built a real-time monitoring dashboard with Flask, Dash and Plotly
+- Set up Raspberry Pi 5 for edge deployment and on-device inference
+
+</td>
+<td width="50%" valign="top">
+
+### 💻 Freelance Data Scientist · Fiverr
+
+📍 Remote &nbsp;|&nbsp; 📅 2025 - Present
+
+- Level 2 seller with a 5.0★ rating from international clients
+- Data analysis, statistical modelling and machine learning projects
+- Business automation with Excel/VBA, Google Sheets and Power BI
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📊 Data Analyst Intern · Xact Mind Pvt Ltd
+
+📍 Kotli, AJK, Pakistan &nbsp;|&nbsp; 📅 Jan 2024 - Mar 2024
+
+- Wrote 50+ Python scripts for data processing and automation
+- Managed SQL databases and automated data collection via web scraping
+- Built interactive client dashboards with Plotly and Dash
+
+</td>
+<td width="50%" valign="top">
+
+### 🎓 BS Data Science · University of Kotli AJK
+
+📅 2021 - 2025 &nbsp;|&nbsp; CGPA 3.64 / 4.00
+
+- Thesis: **FIRO: Edge-Based Wildfire Detection Using MobileNetV2**
+- Focus: data science, machine learning, AI and edge computing
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -291,20 +342,21 @@ A data science and AI development company, registered at the **Software Technolo
 
 <div align="center">
 
-### *FIRO: Wildfire Detection using MobileNet Lite and Edge AI*
+### *FIRO: Real-Time Wildfire Detection on Low-Power Edge Hardware*
 
-**Manuscript in preparation · Targeting an IEEE conference (2025–2026)**
+**Manuscript in preparation for submission**
 
-Real-time wildfire detection with MobileNetV2 and transfer learning, deployed on Raspberry Pi 5 for edge inference in remote, off-grid environments.
+A quantised MobileNetV2 that runs a full fire / no-fire inference in about 63 ms on a Raspberry Pi 5, in 2.58 MB, with 97.10% accuracy and no internet connection.
 
+[![Paper](https://img.shields.io/badge/Paper%20%26%20Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/datixai/Firo-Research-Paper)
 ![Status](https://img.shields.io/badge/Status-In%20Preparation-F97316?style=for-the-badge)
-![Field](https://img.shields.io/badge/Field-Edge%20AI%20%2F%20Computer%20Vision-0E7490?style=for-the-badge)
 
-### *q-ROFD: q-rung Orthopair Fuzzy Dominance for Noisy Evolutionary Multi-Objective Optimisation*
+### *Evolutionary Multi-Objective Optimisation with q-Rung Orthopair Fuzzy Dominance under Evaluation Uncertainty*
 
-**With Muhammad Saeed Raja (Riphah International University)**
+**M. S. Raja and A. Ali (submitted)**
 
 [![Code](https://img.shields.io/badge/Code%20%26%20Data-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/datixai/q-rung-fuzzy-dominance)
+![Status](https://img.shields.io/badge/Status-Submitted-0E7490?style=for-the-badge)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--1885--9225-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0000-1885-9225)
 
 </div>
@@ -344,7 +396,7 @@ Real-time wildfire detection with MobileNetV2 and transfer learning, deployed on
 
 </div>
 
-Explore my [repositories](https://github.com/datixai?tab=repositories) for work in computer vision, edge AI, machine learning, data analytics and web development.
+Explore my [repositories](https://github.com/datixai?tab=repositories) for work in computer vision, edge AI, robotics, machine learning, data analytics and web development.
 
 ---
 
